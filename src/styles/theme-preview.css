@@ -1,0 +1,185 @@
+/* ═══════════════════════════════════════════════════
+   Theme Preview Pages
+   ═══════════════════════════════════════════════════ */
+
+/* ── "Theme Not Found" fallback ── */
+.tp-not-found {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  padding: 60px;
+  text-align: center;
+}
+
+.tp-not-found h1 {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.tp-not-found p {
+  color: #666;
+  margin-bottom: 32px;
+}
+
+.tp-not-found-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+
+.tp-not-found-link {
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  background: #F5F3EE;
+  color: #0F1F3D;
+  font-weight: 600;
+  font-size: 14px;
+  border: 1px solid #EDEDEB;
+  transition: all 0.2s;
+  width: 340px;
+  text-align: left;
+  display: block;
+}
+
+.tp-not-found-link:hover {
+  background: #EDEDEB;
+}
+
+.tp-not-found-link span {
+  font-size: 12px;
+  color: #8A8A82;
+}
+
+/* ── Floating theme banner ── */
+.tp-banner {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  background: rgba(15, 31, 61, 0.9);
+  backdrop-filter: blur(12px);
+  color: white;
+  padding: 10px 24px;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tp-banner-label {
+  opacity: 0.5;
+}
+
+.tp-banner-link {
+  color: #C8963E;
+  text-decoration: none;
+  border-left: 1px solid rgba(255, 255, 255, 0.15);
+  padding-left: 16px;
+  font-size: 12px;
+}
+
+.tp-banner-link:hover {
+  color: #daa94e;
+}
+
+/* ── Theme Index page ── */
+.tp-index {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  padding: 60px 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tp-index-header {
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+.tp-index-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #C8963E;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.tp-index-header h1 {
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.tp-index-header p {
+  color: #8A8A82;
+  font-size: 15px;
+}
+
+.tp-index-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+/* ── Theme card ── */
+.tp-card {
+  text-decoration: none;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #EDEDEB;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: block;
+  box-shadow: 0 2px 8px rgba(15, 31, 61, 0.06);
+}
+
+.tp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(15, 31, 61, 0.1);
+}
+
+.tp-card-colors {
+  display: flex;
+  height: 60px;
+}
+
+.tp-card-colors > div {
+  flex: 1;
+}
+
+.tp-card-body {
+  padding: 16px 20px;
+}
+
+.tp-card-name {
+  font-weight: 700;
+  font-size: 15px;
+  color: #0F1F3D;
+  margin-bottom: 4px;
+}
+
+.tp-card-desc {
+  font-size: 12px;
+  color: #8A8A82;
+  line-height: 1.5;
+}
+
+.tp-card-swatches {
+  margin-top: 12px;
+  display: flex;
+  gap: 6px;
+}
+
+.tp-swatch {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
